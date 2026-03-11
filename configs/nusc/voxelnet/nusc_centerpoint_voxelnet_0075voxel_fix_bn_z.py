@@ -186,6 +186,7 @@ data = dict(
         test_mode=True,
         ann_file=val_anno,
         nsweeps=nsweeps,
+        version="v1.0-mini",
         class_names=class_names,
         pipeline=test_pipeline,
     ),
